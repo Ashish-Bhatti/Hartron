@@ -1,0 +1,29 @@
+body{
+    background: #000;
+}
+
+.main{
+    height: 200px;
+    width: 200px;
+    background-color: red;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+
+
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+}
+
+.second{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
